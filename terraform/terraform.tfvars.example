@@ -1,0 +1,13 @@
+# AWS Configuration
+aws_region      = "us-east-1"
+project_name    = "cloudlaunch"
+environment     = "dev"
+
+# VPC Configuration
+vpc_cidr              = "10.0.0.0/16"
+availability_zones    = ["us-east-1a", "us-east-1b"]
+
+# EC2 Configuration
+instance_type     = "t3.micro"
+key_name          = ""  # Set your EC2 key pair name
+allowed_ssh_cidr  = ""  # Set your trusted IP/CIDR to enable SSH
